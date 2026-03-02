@@ -1,0 +1,92 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    width: 950px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 8px;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background: #f5f5f5;
+}
+
+.total {
+    text-align: right;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.filter {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.download-btn {
+    background: #007bff;
+}
+
+.theme-btn {
+    background: #333;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark .container {
+    background: #1e1e1e;
+}
+
+body.dark th {
+    background: #333;
+}
+
+body.dark input,
+body.dark select {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark button {
+    opacity: 0.9;
+}
